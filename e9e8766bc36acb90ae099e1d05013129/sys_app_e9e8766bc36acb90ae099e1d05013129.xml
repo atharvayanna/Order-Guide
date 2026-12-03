@@ -24,6 +24,7 @@
         <scope>x_2052756_order_0</scope>
         <scoped_administration>false</scoped_administration>
         <short_description>This is app created for order guide assesment.</short_description>
+        <sn_managed>false</sn_managed>
         <source>x_2052756_order_0</source>
         <store_correlation_id/>
         <store_url/>

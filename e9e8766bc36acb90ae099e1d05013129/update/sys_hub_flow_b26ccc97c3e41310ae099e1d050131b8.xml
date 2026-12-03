@@ -600,6 +600,7 @@
     </sys_hub_flow_logic_instance_v2>
     <sys_hub_pill_compound action="delete_multiple" query="attached_to=b26ccc97c3e41310ae099e1d050131b8"/>
     <sys_hub_flow_variable action="delete_multiple" query="model=b26ccc97c3e41310ae099e1d050131b8"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_b26ccc97c3e41310ae099e1d050131b8"/>
     <sys_documentation action="INSERT_OR_UPDATE">
         <element>table_name</element>
         <help/>
@@ -1221,6 +1222,7 @@
     </sys_hub_flow_logic_instance_v2>
     <sys_hub_pill_compound action="delete_multiple" query="attached_to=299c84d7c3e41310ae099e1d050131b5"/>
     <sys_hub_flow_variable action="delete_multiple" query="model=299c84d7c3e41310ae099e1d050131b5"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_299c84d7c3e41310ae099e1d050131b5"/>
     <sys_documentation action="INSERT_OR_UPDATE">
         <element>request_item</element>
         <help/>
@@ -1272,7 +1274,7 @@
     <sys_hub_flow action="UPDATE">
         <sys_id>b26ccc97c3e41310ae099e1d050131b8</sys_id>
         <latest_snapshot>299c84d7c3e41310ae099e1d050131b5</latest_snapshot>
-        <compiler_build>glide-australia-02-11-2026__patch3-05-25-2026_06-12-2026_1106.zip</compiler_build>
+        <compiler_build>glide-australia-02-11-2026__patch7-09-17-2026_10-06-2026_0905.zip</compiler_build>
         <version_record/>
     </sys_hub_flow>
     <sys_flow_trigger_plan action="delete_multiple" query="plan_id=b26ccc97c3e41310ae099e1d050131b8^sys_idNOT IN799cc4d7c3e41310ae099e1d0501312f"/>
@@ -1280,7 +1282,7 @@
         <binding_strategy>com.snc.process_flow.engine.binding.RunAlways</binding_strategy>
         <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_trigger_plan","id":"799cc4d7c3e41310ae099e1d0501312f","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
         <plan_id>b26ccc97c3e41310ae099e1d050131b8</plan_id>
-        <snapshot>d1483cabc32c9310ae099e1d0501319e</snapshot>
+        <snapshot>0216ae93c3f4d350ae099e1d05013178</snapshot>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-11-19 09:10:06</sys_created_on>
         <sys_domain>global</sys_domain>

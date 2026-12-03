@@ -577,6 +577,7 @@
     </sys_hub_flow_logic_instance_v2>
     <sys_hub_pill_compound action="delete_multiple" query="attached_to=a5b344a8c30bc710ae099e1d05013145"/>
     <sys_hub_flow_variable action="delete_multiple" query="model=a5b344a8c30bc710ae099e1d05013145"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_a5b344a8c30bc710ae099e1d05013145"/>
     <sys_documentation action="INSERT_OR_UPDATE">
         <element>request_item</element>
         <help/>
@@ -1175,6 +1176,7 @@
     </sys_hub_flow_logic_instance_v2>
     <sys_hub_pill_compound action="delete_multiple" query="attached_to=77c41d68c3070b10ae099e1d05013154"/>
     <sys_hub_flow_variable action="delete_multiple" query="model=77c41d68c3070b10ae099e1d05013154"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_77c41d68c3070b10ae099e1d05013154"/>
     <sys_documentation action="INSERT_OR_UPDATE">
         <element>request_item</element>
         <help/>

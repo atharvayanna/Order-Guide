@@ -70,7 +70,7 @@
         <sc_template/>
         <script/>
         <secondary_owners/>
-        <short_description/>
+        <short_description>A standardized onboarding request to provision essential development tools, system access, cloud resources, databases, and collaboration channels for new project teams, ensuring secure and efficient p</short_description>
         <show_variable_help_on_load>false</show_variable_help_on_load>
         <start_closed>false</start_closed>
         <state/>
@@ -78,14 +78,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-11-16 13:21:51</sys_created_on>
         <sys_id>9849ed12c3641b90ae099e1d0501314c</sys_id>
-        <sys_mod_count>29</sys_mod_count>
+        <sys_mod_count>34</sys_mod_count>
         <sys_name>Software Development Environment Setup</sys_name>
         <sys_package display_value="Order_Guide_App" source="x_2052756_order_0">e9e8766bc36acb90ae099e1d05013129</sys_package>
         <sys_policy/>
         <sys_scope display_value="Order_Guide_App">e9e8766bc36acb90ae099e1d05013129</sys_scope>
         <sys_update_name>sc_cat_item_guide_9849ed12c3641b90ae099e1d0501314c</sys_update_name>
         <sys_updated_by>system</sys_updated_by>
-        <sys_updated_on>2026-11-20 06:13:00</sys_updated_on>
+        <sys_updated_on>2026-12-03 05:42:53</sys_updated_on>
         <taxonomy_topic/>
         <template/>
         <template_manager_roles/>
@@ -94,7 +94,7 @@
         <use_sc_layout>true</use_sc_layout>
         <validator/>
         <vendor/>
-        <version>29</version>
+        <version>34</version>
         <visible_bundle>true</visible_bundle>
         <visible_guide>true</visible_guide>
         <visible_standalone>true</visible_standalone>

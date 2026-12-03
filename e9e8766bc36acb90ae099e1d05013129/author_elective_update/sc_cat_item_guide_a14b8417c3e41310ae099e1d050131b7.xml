@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_guide">
+    <sc_cat_item_guide action="DELETE">
+        <access_type>restricted</access_type>
+        <active>false</active>
+        <availability>on_desktop</availability>
+        <billable>false</billable>
+        <cascade>true</cascade>
+        <category/>
+        <cc_render_type>system</cc_render_type>
+        <checked_out/>
+        <cost>0</cost>
+        <custom_cart/>
+        <delivery_plan display_value="DEFAULT">523da512c611228900811a37c97c2014</delivery_plan>
+        <delivery_plan_script/>
+        <delivery_time>1970-01-03 00:00:00</delivery_time>
+        <description><![CDATA[<p> </p>
+<h2>Software Development Environment Setup</h2>
+<p> </p>
+<p>Use this Order Guide to request all the hardware, software, system access, development tools, and infrastructure required to get started on a project.</p>
+<p> </p>
+<p>Based on your role, project details, and technology stack, the relevant catalog items will be presented for you to select. This may include laptops and monitors, software installations, network and VPN access, source code repositories, cloud platforms, project management tools, and database access.</p>
+<p> </p>
+<p>Please provide your employee and project details, select your required environment (Development, Test, UAT, or Production), and specify your project start date.</p>
+<p> </p>
+<p>Your request will be routed through the necessary approvals, including Manager, Application Owner, wherever applicable. Once approved, the respective IT and support teams will work on provisioning the requested resources and access.</p>
+<p> </p>
+<p>Submit this Order Guide to ensure all your project onboarding requirements are initiated through a single request.</p>
+<p> </p>
+<p>Note: Resource provisioning and access are subject to approval and applicable organizational security policies.</p>
+<p> </p>]]></description>
+        <display_price_property>non_zero</display_price_property>
+        <entitlement_script/>
+        <flow_designer_flow/>
+        <fulfillment_automation_level>unspecified</fulfillment_automation_level>
+        <group/>
+        <hide_sp>false</hide_sp>
+        <icon/>
+        <ignore_price>true</ignore_price>
+        <image/>
+        <include_items>true</include_items>
+        <location/>
+        <make_item_non_conversational>false</make_item_non_conversational>
+        <mandatory_attachment>false</mandatory_attachment>
+        <meta/>
+        <mobile_hide_price>false</mobile_hide_price>
+        <mobile_picture/>
+        <mobile_picture_type>use_desktop_picture</mobile_picture_type>
+        <model/>
+        <name>Software Development Environment setup</name>
+        <no_attachment_v2>false</no_attachment_v2>
+        <no_cart>false</no_cart>
+        <no_cart_v2>true</no_cart_v2>
+        <no_delivery_time_v2>false</no_delivery_time_v2>
+        <no_order>false</no_order>
+        <no_order_now>false</no_order_now>
+        <no_proceed_checkout>false</no_proceed_checkout>
+        <no_quantity>false</no_quantity>
+        <no_quantity_v2>false</no_quantity_v2>
+        <no_save_as_draft>false</no_save_as_draft>
+        <no_search>false</no_search>
+        <no_wishlist_v2>false</no_wishlist_v2>
+        <omit_price>false</omit_price>
+        <order>0</order>
+        <order_to_cart>false</order_to_cart>
+        <ordered_item_link/>
+        <owner display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</owner>
+        <picture/>
+        <preview>JavaScript: popupOpenStandard("com.glideapp.servicecatalog_cat_item_guide_view.do?v=1&amp;sysparm_initial=true&amp;sysparm_guide=a14b8417c3e41310ae099e1d050131b7&amp;sysparm_preview=true", "summary");</preview>
+        <price>0</price>
+        <published_ref/>
+        <recurring_frequency/>
+        <request_method>request</request_method>
+        <roles/>
+        <sc_catalogs>e0d08b13c3330100c8b837659bba8fb4</sc_catalogs>
+        <sc_ic_item_staging/>
+        <sc_ic_version/>
+        <sc_template/>
+        <script/>
+        <secondary_owners/>
+        <short_description>This order guide is for requesting dev env.</short_description>
+        <show_variable_help_on_load>false</show_variable_help_on_load>
+        <start_closed>false</start_closed>
+        <state/>
+        <sys_class_name>sc_cat_item_guide</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-19 09:11:11</sys_created_on>
+        <sys_id>a14b8417c3e41310ae099e1d050131b7</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Software Development Environment setup</sys_name>
+        <sys_package display_value="Order_Guide_App" source="x_2052756_order_0">e9e8766bc36acb90ae099e1d05013129</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Order_Guide_App">e9e8766bc36acb90ae099e1d05013129</sys_scope>
+        <sys_update_name>sc_cat_item_guide_a14b8417c3e41310ae099e1d050131b7</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 05:59:04</sys_updated_on>
+        <taxonomy_topic/>
+        <template/>
+        <template_manager_roles/>
+        <two_step>false</two_step>
+        <type>item</type>
+        <use_sc_layout>true</use_sc_layout>
+        <validator/>
+        <vendor/>
+        <version>3</version>
+        <visible_bundle>true</visible_bundle>
+        <visible_guide>true</visible_guide>
+        <visible_standalone>true</visible_standalone>
+        <workflow/>
+    </sc_cat_item_guide>
+    <sys_translated_text action="DELETE" query="documentkey=a14b8417c3e41310ae099e1d050131b7"/>
+    <fx_price action="DELETE" query="id=a14b8417c3e41310ae099e1d050131b7"/>
+    <fx_price action="DELETE">
+        <amount>0</amount>
+        <currency display_value="USD">USD</currency>
+        <field>price</field>
+        <id>a14b8417c3e41310ae099e1d050131b7</id>
+        <parent/>
+        <reference_amount>0</reference_amount>
+        <reference_currency display_value="USD">USD</reference_currency>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-19 09:11:11</sys_created_on>
+        <sys_id>a9dcccd7c3e41310ae099e1d050131a9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-19 09:11:11</sys_updated_on>
+        <table>sc_cat_item_guide</table>
+        <type>calculated</type>
+    </fx_price>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Order_Guide_App">e9e8766bc36acb90ae099e1d05013129</application>
+        <file_path/>
+        <instance_id>67c7d298eb6047d0e483f459bad0cde5</instance_id>
+        <instance_name>dev390973</instance_name>
+        <name>sc_cat_item_guide_a14b8417c3e41310ae099e1d050131b7</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sc_cat_item_guide"&gt;&lt;sc_cat_item_guide action="INSERT_OR_UPDATE"&gt;&lt;access_type&gt;restricted&lt;/access_type&gt;&lt;active&gt;false&lt;/active&gt;&lt;availability&gt;on_desktop&lt;/availability&gt;&lt;billable&gt;false&lt;/billable&gt;&lt;cascade&gt;true&lt;/cascade&gt;&lt;category/&gt;&lt;cc_render_type&gt;system&lt;/cc_render_type&gt;&lt;checked_out/&gt;&lt;cost&gt;0&lt;/cost&gt;&lt;custom_cart/&gt;&lt;delivery_plan display_value="DEFAULT"&gt;523da512c611228900811a37c97c2014&lt;/delivery_plan&gt;&lt;delivery_plan_script/&gt;&lt;delivery_time&gt;1970-01-03 00:00:00&lt;/delivery_time&gt;&lt;description&gt;&lt;![CDATA[&lt;p&gt; &lt;/p&gt;
+&lt;h2&gt;Software Development Environment Setup&lt;/h2&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;Use this Order Guide to request all the hardware, software, system access, development tools, and infrastructure required to get started on a project.&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;Based on your role, project details, and technology stack, the relevant catalog items will be presented for you to select. This may include laptops and monitors, software installations, network and VPN access, source code repositories, cloud platforms, project management tools, and database access.&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;Please provide your employee and project details, select your required environment (Development, Test, UAT, or Production), and specify your project start date.&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;Your request will be routed through the necessary approvals, including Manager, Application Owner, wherever applicable. Once approved, the respective IT and support teams will work on provisioning the requested resources and access.&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;Submit this Order Guide to ensure all your project onboarding requirements are initiated through a single request.&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;Note: Resource provisioning and access are subject to approval and applicable organizational security policies.&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;]]&gt;&lt;/description&gt;&lt;display_price_property&gt;non_zero&lt;/display_price_property&gt;&lt;entitlement_script/&gt;&lt;flow_designer_flow/&gt;&lt;fulfillment_automation_level&gt;unspecified&lt;/fulfillment_automation_level&gt;&lt;group/&gt;&lt;hide_sp&gt;false&lt;/hide_sp&gt;&lt;icon/&gt;&lt;ignore_price&gt;true&lt;/ignore_price&gt;&lt;image/&gt;&lt;include_items&gt;true&lt;/include_items&gt;&lt;location/&gt;&lt;make_item_non_conversational&gt;false&lt;/make_item_non_conversational&gt;&lt;mandatory_attachment&gt;false&lt;/mandatory_attachment&gt;&lt;meta/&gt;&lt;mobile_hide_price&gt;false&lt;/mobile_hide_price&gt;&lt;mobile_picture/&gt;&lt;mobile_picture_type&gt;use_desktop_picture&lt;/mobile_picture_type&gt;&lt;model/&gt;&lt;name&gt;Software Development Environment setup&lt;/name&gt;&lt;no_attachment_v2&gt;false&lt;/no_attachment_v2&gt;&lt;no_cart&gt;false&lt;/no_cart&gt;&lt;no_cart_v2&gt;true&lt;/no_cart_v2&gt;&lt;no_delivery_time_v2&gt;false&lt;/no_delivery_time_v2&gt;&lt;no_order&gt;false&lt;/no_order&gt;&lt;no_order_now&gt;false&lt;/no_order_now&gt;&lt;no_proceed_checkout&gt;false&lt;/no_proceed_checkout&gt;&lt;no_quantity&gt;false&lt;/no_quantity&gt;&lt;no_quantity_v2&gt;false&lt;/no_quantity_v2&gt;&lt;no_save_as_draft&gt;false&lt;/no_save_as_draft&gt;&lt;no_search&gt;false&lt;/no_search&gt;&lt;no_wishlist_v2&gt;false&lt;/no_wishlist_v2&gt;&lt;omit_price&gt;false&lt;/omit_price&gt;&lt;order&gt;0&lt;/order&gt;&lt;order_to_cart&gt;false&lt;/order_to_cart&gt;&lt;ordered_item_link/&gt;&lt;owner display_value="System Administrator"&gt;6816f79cc0a8016401c5a33be04be441&lt;/owner&gt;&lt;picture/&gt;&lt;preview&gt;JavaScript: popupOpenStandard("com.glideapp.servicecatalog_cat_item_guide_view.do?v=1&amp;amp;sysparm_initial=true&amp;amp;sysparm_guide=a14b8417c3e41310ae099e1d050131b7&amp;amp;sysparm_preview=true", "summary");&lt;/preview&gt;&lt;price&gt;0&lt;/price&gt;&lt;published_ref/&gt;&lt;recurring_frequency/&gt;&lt;request_method&gt;request&lt;/request_method&gt;&lt;roles/&gt;&lt;sc_catalogs&gt;e0d08b13c3330100c8b837659bba8fb4&lt;/sc_catalogs&gt;&lt;sc_ic_item_staging/&gt;&lt;sc_ic_version/&gt;&lt;sc_template/&gt;&lt;script/&gt;&lt;secondary_owners/&gt;&lt;short_description&gt;This order guide is for requesting dev env.&lt;/short_description&gt;&lt;show_variable_help_on_load&gt;false&lt;/show_variable_help_on_load&gt;&lt;start_closed&gt;false&lt;/start_closed&gt;&lt;state/&gt;&lt;sys_class_name&gt;sc_cat_item_guide&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-11-19 09:11:11&lt;/sys_created_on&gt;&lt;sys_id&gt;a14b8417c3e41310ae099e1d050131b7&lt;/sys_id&gt;&lt;sys_mod_count&gt;3&lt;/sys_mod_count&gt;&lt;sys_name&gt;Software Development Environment setup&lt;/sys_name&gt;&lt;sys_package display_value="Order_Guide_App" source="x_2052756_order_0"&gt;e9e8766bc36acb90ae099e1d05013129&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Order_Guide_App"&gt;e9e8766bc36acb90ae099e1d05013129&lt;/sys_scope&gt;&lt;sys_update_name&gt;sc_cat_item_guide_a14b8417c3e41310ae099e1d050131b7&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-11-20 05:59:04&lt;/sys_updated_on&gt;&lt;taxonomy_topic/&gt;&lt;template/&gt;&lt;template_manager_roles/&gt;&lt;two_step&gt;false&lt;/two_step&gt;&lt;type&gt;item&lt;/type&gt;&lt;use_sc_layout&gt;true&lt;/use_sc_layout&gt;&lt;validator/&gt;&lt;vendor/&gt;&lt;version&gt;3&lt;/version&gt;&lt;visible_bundle&gt;true&lt;/visible_bundle&gt;&lt;visible_guide&gt;true&lt;/visible_guide&gt;&lt;visible_standalone&gt;true&lt;/visible_standalone&gt;&lt;workflow/&gt;&lt;/sc_cat_item_guide&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=a14b8417c3e41310ae099e1d050131b7"/&gt;&lt;fx_price action="delete_multiple" query="id=a14b8417c3e41310ae099e1d050131b7"/&gt;&lt;fx_price action="INSERT_OR_UPDATE"&gt;&lt;amount&gt;0&lt;/amount&gt;&lt;currency display_value="USD"&gt;USD&lt;/currency&gt;&lt;field&gt;price&lt;/field&gt;&lt;id&gt;a14b8417c3e41310ae099e1d050131b7&lt;/id&gt;&lt;parent/&gt;&lt;reference_amount&gt;0&lt;/reference_amount&gt;&lt;reference_currency display_value="USD"&gt;USD&lt;/reference_currency&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-11-19 09:11:11&lt;/sys_created_on&gt;&lt;sys_id&gt;a9dcccd7c3e41310ae099e1d050131a9&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-11-19 09:11:11&lt;/sys_updated_on&gt;&lt;table&gt;sc_cat_item_guide&lt;/table&gt;&lt;type&gt;calculated&lt;/type&gt;&lt;/fx_price&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-245235745</payload_hash>
+        <record_name>Software Development Environment setup</record_name>
+        <reverted_from/>
+        <source>3d372d52c3d747d0ae099e1d05013171</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 05:59:04</sys_created_on>
+        <sys_id>817a202fc3a89310ae099e1d050131ea</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a1f78978df0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 05:59:04</sys_updated_on>
+        <type>Order guide</type>
+        <update_guid>cd7a202f9aa89310c26202a398014be8</update_guid>
+        <update_guid_history>cd7a202f9aa89310c26202a398014be8:-245235745,565a2ceb2ca893108c95ddd998569866:1016161123,31dcccd770e4131030b0f9e47ada0ddb:-1735568038,f5dcccd7fce413108ecd4691e27b7dbb:463519766</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Software Development Environment setup">b0e12ba3c3b85750ae099e1d050131bf</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-03 05:36:11</sys_created_on>
+        <sys_db_object display_value="" name="sc_cat_item_guide">sc_cat_item_guide</sys_db_object>
+        <sys_id>682a525cf82142b496ae25ca65d146e1</sys_id>
+        <sys_metadata>a14b8417c3e41310ae099e1d050131b7</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Software Development Environment setup</sys_name>
+        <sys_package display_value="Order_Guide_App" source="x_2052756_order_0">e9e8766bc36acb90ae099e1d05013129</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Order_Guide_App">e9e8766bc36acb90ae099e1d05013129</sys_scope>
+        <sys_scope_delete display_value="">120f1c60b65b4dbc855c3acbc1e33ab9</sys_scope_delete>
+        <sys_update_name>sc_cat_item_guide_a14b8417c3e41310ae099e1d050131b7</sys_update_name>
+        <sys_update_version display_value="sc_cat_item_guide_a14b8417c3e41310ae099e1d050131b7">817a202fc3a89310ae099e1d050131ea</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-03 05:36:11</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

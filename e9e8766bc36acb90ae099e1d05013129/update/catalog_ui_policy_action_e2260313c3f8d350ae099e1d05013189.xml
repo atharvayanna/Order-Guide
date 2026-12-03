@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="catalog_ui_policy_action">
+    <catalog_ui_policy_action action="INSERT_OR_UPDATE">
+        <catalog_item display_value="Software">b8bb4cdac368d790ae099e1d0501316c</catalog_item>
+        <catalog_variable>IO:33011813c3281310ae099e1d050131c1</catalog_variable>
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field/>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>ignore</mandatory>
+        <order>100</order>
+        <sys_class_name>catalog_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 08:56:35</sys_created_on>
+        <sys_id>e2260313c3f8d350ae099e1d05013189</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>sw_dev_env_setup</sys_name>
+        <sys_package display_value="Order_Guide_App" source="x_2052756_order_0">e9e8766bc36acb90ae099e1d05013129</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Order_Guide_App">e9e8766bc36acb90ae099e1d05013129</sys_scope>
+        <sys_update_name>catalog_ui_policy_action_e2260313c3f8d350ae099e1d05013189</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 08:56:35</sys_updated_on>
+        <table/>
+        <ui_policy display_value="Hide SW variables">4ec58b9fc3b8d350ae099e1d05013156</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <variable>sw_dev_env_setup</variable>
+        <variable_set/>
+        <visible>false</visible>
+    </catalog_ui_policy_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=e2260313c3f8d350ae099e1d05013189"/>
+</record_update>

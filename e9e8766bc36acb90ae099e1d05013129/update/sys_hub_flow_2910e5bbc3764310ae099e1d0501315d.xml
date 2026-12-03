@@ -317,6 +317,7 @@
     <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=2910e5bbc3764310ae099e1d0501315d"/>
     <sys_hub_pill_compound action="delete_multiple" query="attached_to=2910e5bbc3764310ae099e1d0501315d"/>
     <sys_hub_flow_variable action="delete_multiple" query="model=2910e5bbc3764310ae099e1d0501315d"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_2910e5bbc3764310ae099e1d0501315d"/>
     <sys_documentation action="INSERT_OR_UPDATE">
         <element>table_name</element>
         <help/>
